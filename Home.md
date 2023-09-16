@@ -1,4 +1,4 @@
-Welcome to the FossilCatalog wiki!
+# Welcome to the FossilCatalog wiki!
 
 The Fossil Catalog is a simple web application aimed at collectors. Primarily it is used for cataloging fossils. 
 
